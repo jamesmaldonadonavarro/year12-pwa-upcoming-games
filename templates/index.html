@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Upcoming Games</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <script src="/static/js/app.js"></script>
+  <body>
+    <h1>Search Games</h1>
+
+    <div class="filters">
+      <input
+        id="search"
+        type="search"
+        placeholder="Search by name, genre, developer, platform or date..."
+      />
+
+      <select id="searchby">
+        <option value="all">Sort by all entries</option>
+        <option value="title">Sort by name</option>
+        <option value="genre">Sort by genre</option>
+        <option value="developer">Sort by developer</option>
+        <option value="platform">Sort by platform</option>
+        <option value="date">Sort by date</option>
+      </select>
+
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <p id="status"></p>
+    <ul id="results"></ul>
+
+    <script src="/static/js/apps.js"></script>
+  </body>
+</html>
