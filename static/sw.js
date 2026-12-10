@@ -1,4 +1,4 @@
-const CACHE = "game-catalogue-v2";
+const CACHE = "game-catalogue-v3";
 const FILES = [
   "/",
   "/static/css/style.css",
