@@ -116,12 +116,12 @@ body::after {
 
 body::before {
   left: 0;
-  background-image: url("/static/images/decoration-left.png");
+  background-image: url("/static/images/decoration-left.jpg");
 }
 
 body::after {
   right: 0;
-  background-image: url("/static/images/decoration-right.png");
+  background-image: url("/static/images/decoration-right.jpg");
 }
 
 body > * {
