@@ -1,12 +1,9 @@
 const CACHE = "game-catalogue-v1";
-const FILE = [
+const FILES = [
   "/",
-  "/index.html",
-  "/css/style.css",
-  "/js/app.js",
-  "/manifest.json",
-  "/icons/icon-192.png",
-  "/icons/icon-512.png",
+  "/static/css/style.css",
+  "/static/js/app.js",
+  "/static/manifest.json",
 ];
 
 // Install: save files in cache

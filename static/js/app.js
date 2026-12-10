@@ -141,8 +141,12 @@ function setupSearch() {
       matchesField(p, field, query),
     );
 
-    renderList("game-list", filteredGames, "No matching games.");
-    renderList("developer-list", filteredDevelopers, "No matching developers.");
+    renderList("games-list", filteredGames, "No matching games.");
+    renderList(
+      "developers-list",
+      filteredDevelopers,
+      "No matching developers.",
+    );
   }
 
   // Click the button, or press Enter in the box
@@ -161,7 +165,7 @@ function setupSearch() {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("/static/service-worker.js")
+      .register("/service-worker.js")
       .catch((err) => console.warn("Service worker not registered:", err));
   }
 }

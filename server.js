@@ -12,7 +12,7 @@ const database = JSON.parse(fs.readFileSync(jsonFile, "utf8"));
 
 // To allow service worker to cover whole site
 app.get("/service-worker.js", (req, res) => {
-  res.sendFile(path.join(__dirname, "static", "service-worker.js"));
+  res.sendFile(path.join(__dirname, "static", "sw.js"));
 });
 
 // Serve static files
@@ -20,17 +20,21 @@ app.use("/static", express.static(path.join(__dirname, "static")));
 
 // Display homepage
 app.get("/", (req, res) => {
-  res.sendFile(path.join(__dirname, "templates", "index.html"));
+  res.sendFile(path.join(__dirname, "static", "templates", "index.html"));
 });
 
 // Get all games
 app.get("/api/games", (req, res) => {
-  res.json(database.games);
+  res.json(database);
 });
 
 // Get all developers
 app.get("/api/developers", (req, res) => {
-  res.json(database.developers);
+  const developers = [
+    ...new Set(database.map((game) => game.developer).filter(Boolean)),
+  ].map((name) => ({ name }));
+
+  res.json(developers);
 });
 
 // Get all database records
