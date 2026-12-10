@@ -39,7 +39,7 @@ function createCard(record) {
   card.className = "card";
 
   const details = Object.entries(record)
-    .filter(([key]) => !["title", "name"].includes(key))
+    .filter(([key]) => !["title", "name", "id"].includes(key))
     .map(
       ([key, value]) =>
         `<p><strong>${escapeHTML(formatLabel(key))}:</strong> ${escapeHTML(
@@ -130,14 +130,13 @@ function setupSearch() {
 
   // Click the button, or press Enter in the box
   if (searchBtn) searchBtn.addEventListener("click", runSearch);
-  if (sortBy) sortBy.addEventListener("change", runSearch);
   input.addEventListener("keydown", (e) => {
     if (e.key === "Enter") runSearch();
   });
 
   // Optional: also filter live while typing / changing the dropdown
-  input.addEventListener("input", runSearch);
-  if (searchBy) searchBy.addEventListener("change", runSearch);
+  // input.addEventListener("input", runSearch);
+  // if (searchBy) searchBy.addEventListener("change", runSearch);
 }
 
 // ---------- PWA: service worker ----------
