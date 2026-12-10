@@ -1,152 +1,152 @@
 [
-    {
-        "id": 1,
-        "title": "GTA IV",
-        "genre": "Open-World, Action-Adventure",
-        "developer": "Rockstar Games",
-        "platform": "PS5, Xbox Series X/S (PC later release)",
-        "releaseDate": "2026/11/19",
-        "retailPrice": "Standard $130 / Ultimate $160",
-        "budgetEstimate": "~1 to 1.5 billion USD"
-    },
-    {
-        "id": 2,
-        "title": "Dragon Quest XII: Beyond Dreams",
-        "genre": "JRPG",
-        "developer": "Square Enix",
-        "platform": "PC (PS5, Xbox and Switch 2 also anticipated)",
-        "releaseDate": "Unannounced 2027-2028",
-        "retailPrice": "Uncomfirmed, ~$60 to $80",
-        "budgetEstimate": "~230 to 260 million USD"
-    },
-    {
-        "id": 3,
-        "title": "Armatus",
-        "genre": "Action Roguelite, Third-Person Shooter, RPG",
-        "developer": "Counterplay Games",
-        "platform": "PC, PS5, Switch 2, Xbox Series X/S",
-        "releaseDate": "2027/01/07",
-        "retailPrice": "$70 (PS5), $85 to $90 (Switch 2), PC and Xbox unannounced",
-        "budgetEstimate": "~10 to 25 million USD"
-    },
-    {
-        "id": 4,
-        "title": "Fable",
-        "genre": "Action RPG",
-        "developer": "Playground Games",
-        "platform": "PC, PS5, Xbox Series S/X",
-        "releaseDate": "2027/02/23",
-        "retailPrice": "Standard $110, Premium $160",
-        "budgetEstimate": "~200 to 300 million USD"
-    },
-    {
-        "id": 5,
-        "title": "God of War: Laufey",
-        "genre": "Action-Adventure, Hack and Slash, RPG",
-        "developer": "Santa Monica Studio",
-        "platform": "PS5",
-        "releaseDate": "2027/05/20",
-        "retailPrice": "$125",
-        "budgetEstimate": "~300 to 500 million USD"
-    },
-    {
-        "id": 6,
-        "title": "Exodus",
-        "genre": "Action-Adventure RPG",
-        "developer": "Archetype Entertainment",
-        "platform": "PC, PS5, Xbox Series X/S",
-        "releaseDate": "2027/04/07",
-        "retailPrice": "Unannounced",
-        "budgetEstimate": "Unannounced"
-    },
-    {
-        "id": 7,
-        "title": "Clockwork Revolution",
-        "genre": "Action RPG, FPS",
-        "developer": "InXile Entertainment",
-        "platform": "PC, Xbox Series S/X,",
-        "releaseDate": "Unannounced 2027",
-        "retailPrice": "Unannounced",
-        "budgetEstimate": "~100 million USD"
-    },
-    {
-        "id": 8,
-        "title": "Until Dawn 2",
-        "genre": "Interactive Narrative, Survival Horror",
-        "developer": "Firesprite",
-        "platform": "PS5",
-        "releaseDate": "2027/01/28",
-        "retailPrice": "Standard $75, Deluxe $95",
-        "budgetEstimate": "~50 to 80 milion USD"
-    },
-    {
-        "id": 9,
-        "title": "Tomb Raider: Legacy of Atlantis",
-        "genre": "Action-Adventure, Platforming, Puzzle-Solving, Shooter",
-        "developer": "Crystal Dynamics",
-        "platform": "PC, PS5, Switch 2, Xbox Series X/S",
-        "releaseDate": "2027/02/12",
-        "retailPrice": "Standard $100, Deluxe $120",
-        "budgetEstimate": "~$100 million USD"
-    },
-    {
-        "id": 10,
-        "title": "Metroid Ravenous",
-        "genre": "Action-Adventure, Metroidvania, 2.5D Side-Scrolling Shooter, Platformer",
-        "developer": "MercurySteam",
-        "platform": "Switch 2",
-        "releaseDate": "2027/01/28",
-        "retailPrice": "Standard $95, Special $195",
-        "budgetEstimate": "~$20 to 30 million USD"
-    },
-    {
-        "id": 11,
-        "title": "Kingdom Hearts IV",
-        "genre": "Action RPG",
-        "developer": "Square Enix",
-        "platform": "PC, PS5, Switch 2, Xbox Series X/S",
-        "releaseDate": "Late 2027",
-        "retailPrice": "Uncomfirmed, ~$115 to $125+",
-        "budgetEstimate": "~$100 to 150 million USD (excluding marketing)"
-    },
-    {
-        "id": 12,
-        "title": "Persona 4 Revival",
-        "genre": "RPG, Social Sim",
-        "developer": "P-Studio",
-        "platform": "PC, PS5, Switch 2, Xbox Series X/S",
-        "releaseDate": "2027/02/18 (Switch 2 delayed)",
-        "retailPrice": "Standard $99 to $108, Deluxe $130, Collector Edition $250",
-        "budgetEstimate": "Uncomfirmed, ~25 to 40 million USD"
-    },
-    {
-        "id": 13,
-        "title": "Marvel 1943: Rise of Hydra",
-        "genre": "Action-Adventure, Story-Driven/Single-Player",
-        "developer": "Skydance",
-        "platform": "PC, PS5, Xbox Series X/S",
-        "releaseDate": "Unannounced 2027",
-        "retailPrice": "Unannounced",
-        "budgetEstimate": "Uncomfirmed, ~50+ million USD"
-    },
-    {
-        "id": 14,
-        "title": "Wo Long 2: Wings of Ember",
-        "genre": "Action RPG, Souls-like",
-        "developer": "Team Ninja",
-        "platform": "PC, PS5, Switch 2, Xbox Series X/S",
-        "releaseDate": "2027/03/04",
-        "retailPrice": "Uncomfirmed, Standard $105-110, Deluxe $150-155",
-        "budgetEstimate": "Uncomfirmed, ~$25 to 45 million USD"
-    },
-    {
-        "id": 15,
-        "title": "Resident Evil Veronica",
-        "genre": "Action-Adventure, Survival Horror",
-        "developer": "Capcom",
-        "platform": "PC, PS5, Switch 2, Xbox Series X/S",
-        "releaseDate": "Unannounced 2027",
-        "retailPrice": "Uncomfirmed, ~$100+",
-        "budgetEstimate": "Uncomfirmed, ~$40 to 70 million USD"
-    }
+  {
+    "id": 1,
+    "title": "GTA VI",
+    "genre": "Open-World, Shooter, Action-Adventure",
+    "developer": "Rockstar Games",
+    "platform": "PS5, Xbox Series X/S (PC later release)",
+    "releaseDate": "2026/11/19",
+    "retailPrice": "Standard $130 / Ultimate $160",
+    "budgetEstimate": "~1 to 1.5 billion USD"
+  },
+  {
+    "id": 2,
+    "title": "Dragon Quest XII: Beyond Dreams",
+    "genre": "JRPG",
+    "developer": "Square Enix",
+    "platform": "PC (PS5, Xbox and Switch 2 also anticipated)",
+    "releaseDate": "Unannounced 2027-2028",
+    "retailPrice": "Uncomfirmed, ~$60 to $80",
+    "budgetEstimate": "~230 to 260 million USD"
+  },
+  {
+    "id": 3,
+    "title": "Armatus",
+    "genre": "Action Roguelite, Third-Person Shooter, RPG",
+    "developer": "Counterplay Games",
+    "platform": "PC, PS5, Switch 2, Xbox Series X/S",
+    "releaseDate": "2027/01/07",
+    "retailPrice": "$70 (PS5), $85 to $90 (Switch 2), PC and Xbox unannounced",
+    "budgetEstimate": "~10 to 25 million USD"
+  },
+  {
+    "id": 4,
+    "title": "Fable",
+    "genre": "Action RPG",
+    "developer": "Playground Games",
+    "platform": "PC, PS5, Xbox Series S/X",
+    "releaseDate": "2027/02/23",
+    "retailPrice": "Standard $110, Premium $160",
+    "budgetEstimate": "~200 to 300 million USD"
+  },
+  {
+    "id": 5,
+    "title": "God of War: Laufey",
+    "genre": "Action-Adventure, Hack and Slash, RPG",
+    "developer": "Santa Monica Studio",
+    "platform": "PS5",
+    "releaseDate": "2027/05/20",
+    "retailPrice": "$125",
+    "budgetEstimate": "~300 to 500 million USD"
+  },
+  {
+    "id": 6,
+    "title": "Exodus",
+    "genre": "Action-Adventure RPG",
+    "developer": "Archetype Entertainment",
+    "platform": "PC, PS5, Xbox Series X/S",
+    "releaseDate": "2027/04/07",
+    "retailPrice": "Unannounced",
+    "budgetEstimate": "Unannounced"
+  },
+  {
+    "id": 7,
+    "title": "Clockwork Revolution",
+    "genre": "Action RPG, FPS",
+    "developer": "InXile Entertainment",
+    "platform": "PC, Xbox Series S/X,",
+    "releaseDate": "Unannounced 2027",
+    "retailPrice": "Unannounced",
+    "budgetEstimate": "~100 million USD"
+  },
+  {
+    "id": 8,
+    "title": "Until Dawn 2",
+    "genre": "Interactive Narrative, Survival Horror",
+    "developer": "Firesprite",
+    "platform": "PS5",
+    "releaseDate": "2027/01/28",
+    "retailPrice": "Standard $75, Deluxe $95",
+    "budgetEstimate": "~50 to 80 million USD"
+  },
+  {
+    "id": 9,
+    "title": "Tomb Raider: Legacy of Atlantis",
+    "genre": "Action-Adventure, Platforming, Puzzle-Solving, Shooter",
+    "developer": "Crystal Dynamics",
+    "platform": "PC, PS5, Switch 2, Xbox Series X/S",
+    "releaseDate": "2027/02/12",
+    "retailPrice": "Standard $100, Deluxe $120",
+    "budgetEstimate": "~$100 million USD"
+  },
+  {
+    "id": 10,
+    "title": "Metroid Ravenous",
+    "genre": "Action-Adventure, Metroidvania, 2.5D Side-Scrolling Shooter, Platformer",
+    "developer": "MercurySteam",
+    "platform": "Switch 2",
+    "releaseDate": "2027/01/28",
+    "retailPrice": "Standard $95, Special $195",
+    "budgetEstimate": "~$20 to 30 million USD"
+  },
+  {
+    "id": 11,
+    "title": "Kingdom Hearts IV",
+    "genre": "Action RPG",
+    "developer": "Square Enix",
+    "platform": "PC, PS5, Switch 2, Xbox Series X/S",
+    "releaseDate": "Late 2027",
+    "retailPrice": "Uncomfirmed, ~$115 to $125+",
+    "budgetEstimate": "~$100 to 150 million USD (excluding marketing)"
+  },
+  {
+    "id": 12,
+    "title": "Persona 4 Revival",
+    "genre": "RPG, Social Sim",
+    "developer": "P-Studio",
+    "platform": "PC, PS5, Switch 2, Xbox Series X/S",
+    "releaseDate": "2027/02/18 (Switch 2 delayed)",
+    "retailPrice": "Standard $99 to $108, Deluxe $130, Collector Edition $250",
+    "budgetEstimate": "Uncomfirmed, ~25 to 40 million USD"
+  },
+  {
+    "id": 13,
+    "title": "Marvel 1943: Rise of Hydra",
+    "genre": "Action-Adventure, Story-Driven/Single-Player",
+    "developer": "Skydance",
+    "platform": "PC, PS5, Xbox Series X/S",
+    "releaseDate": "Unannounced 2027",
+    "retailPrice": "Unannounced",
+    "budgetEstimate": "Uncomfirmed, ~50+ million USD"
+  },
+  {
+    "id": 14,
+    "title": "Wo Long 2: Wings of Ember",
+    "genre": "Action RPG, Souls-like",
+    "developer": "Team Ninja",
+    "platform": "PC, PS5, Switch 2, Xbox Series X/S",
+    "releaseDate": "2027/03/04",
+    "retailPrice": "Uncomfirmed, Standard $105-110, Deluxe $150-155",
+    "budgetEstimate": "Uncomfirmed, ~$25 to 45 million USD"
+  },
+  {
+    "id": 15,
+    "title": "Resident Evil Veronica",
+    "genre": "Action-Adventure, Survival Horror",
+    "developer": "Capcom",
+    "platform": "PC, PS5, Switch 2, Xbox Series X/S",
+    "releaseDate": "Unannounced 2027",
+    "retailPrice": "Uncomfirmed, ~$100+",
+    "budgetEstimate": "Uncomfirmed, ~$40 to 70 million USD"
+  }
 ]
