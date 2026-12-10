@@ -19,19 +19,28 @@
       />
 
       <select id="searchby">
-        <option value="all">Sort by all entries</option>
+        <option value="all">Search by all entries</option>
+        <option value="title">Search by name</option>
+        <option value="genre">Search by genre</option>
+        <option value="developer">Search by developer</option>
+        <option value="platform">Search by platform</option>
+        <option value="date">Search by date (YYYY/MM/DD)</option>
+      </select>
+
+      <select id="sortby">
+        <option value="">No sorting</option>
         <option value="title">Sort by name</option>
         <option value="genre">Sort by genre</option>
         <option value="developer">Sort by developer</option>
         <option value="platform">Sort by platform</option>
-        <option value="date">Sort by date</option>
+        <option value="releaseDate">Sort by date (YYYY/MM/DD)</option>
       </select>
 
       <button id="searchBtn">Search</button>
     </div>
 
     <p id="status"></p>
-    <ul id="results"></ul>
+    <div id="games-list"></div>
 
     <script src="/static/js/app.js"></script>
   </body>

@@ -2,7 +2,6 @@
 // Front-end script: loads data from the Express API and renders it in index.html
 
 let games = [];
-let developers = [];
 
 // ---------- Helpers ----------
 
@@ -78,13 +77,9 @@ async function fetchJSON(url) {
 
 async function loadCatalogue() {
   try {
-    [games, developers] = await Promise.all([
-      fetchJSON("/api/games"),
-      fetchJSON("/api/developers"),
-    ]);
+    games = await fetchJSON("/api/games");
 
     renderList("games-list", games, "No games found.");
-    renderList("developers-list", developers, "No developers found.");
   } catch (error) {
     console.error(error);
     getContainer("games-list").innerHTML =
@@ -109,26 +104,8 @@ function matchesField(record, field, query) {
 
 function setupSearch() {
   const input = document.getElementById("search");
-  if (!input) return;
-
-  input.addEventListener("input", () => {
-    const query = input.value.trim().toLowerCase();
-
-    const filteredgames = games.filter((game) =>
-      JSON.stringify(game).toLowerCase().includes(query),
-    );
-    const filtereddevelopers = developers.filter((developer) =>
-      JSON.stringify(developer).toLowerCase().includes(query),
-    );
-
-    renderList("game-list", filteredgames, "No matching games.");
-    renderList("developer-list", filtereddevelopers, "No matching developers.");
-  });
-}
-
-function setupSearch() {
-  const input = document.getElementById("search");
   const searchBy = document.getElementById("searchby");
+  const sortBy = document.getElementById("sortby");
   const searchBtn = document.getElementById("searchBtn");
   if (!input) return;
 
@@ -137,20 +114,23 @@ function setupSearch() {
     const field = searchBy ? searchBy.value : "all";
 
     const filteredGames = games.filter((m) => matchesField(m, field, query));
-    const filteredDevelopers = developers.filter((p) =>
-      matchesField(p, field, query),
-    );
+
+    if (sortBy?.value) {
+      filteredGames.sort((a, b) =>
+        String(a[sortBy.value] ?? "").localeCompare(
+          String(b[sortBy.value] ?? ""),
+          undefined,
+          { numeric: true, sensitivity: "base" },
+        ),
+      );
+    }
 
     renderList("games-list", filteredGames, "No matching games.");
-    renderList(
-      "developers-list",
-      filteredDevelopers,
-      "No matching developers.",
-    );
   }
 
   // Click the button, or press Enter in the box
   if (searchBtn) searchBtn.addEventListener("click", runSearch);
+  if (sortBy) sortBy.addEventListener("change", runSearch);
   input.addEventListener("keydown", (e) => {
     if (e.key === "Enter") runSearch();
   });
