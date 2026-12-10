@@ -27,7 +27,7 @@
         "workbench.editorAssociations": {
           "*.md": "vscode.markdown.preview.editor"
         },
-        "workbench.colorTheme": "Default Dark+",
+        "workbench.colorTheme": "Dark+",
         "workbench.iconTheme": "vscode-icons",
         "github.copilot.enable": {
           "python": false,
@@ -65,10 +65,10 @@
       ]
     }
   },
-  "forwardPorts": [5000], // Add the port your Flask app runs on, or others as needed
+  "forwardPorts": [5000], // Add the port your Node app runs on, or others as needed
   "portsAttributes": {
     "5000": {
-      "label": "Flask App",
+      "label": "Web App",
       "onAutoForward": "openBrowser"
     }
   }

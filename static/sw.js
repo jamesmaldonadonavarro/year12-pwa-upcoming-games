@@ -4,6 +4,8 @@ const FILES = [
   "/static/css/style.css",
   "/static/js/app.js",
   "/static/manifest.json",
+  "/static/images/game-icon-192.png",
+  "/static/images/game-icon-512.png",
 ];
 
 // Install: save files in cache
