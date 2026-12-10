@@ -4,7 +4,9 @@
     system-ui,
     -apple-system,
     sans-serif;
-  background: #111827;
+  background:
+    linear-gradient(rgb(17 24 39 / 82%), rgb(17 24 39 / 82%)),
+    url("/static/images/background.jpg") center / cover fixed;
   color: #f9fafb;
 }
 
@@ -99,11 +101,42 @@ button:hover {
   color: #f9fafb;
 }
 
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  z-index: 0;
+  top: 10vh;
+  bottom: 10vh;
+  width: clamp(4rem, 12vw, 10rem);
+  background: center / contain no-repeat;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+body::before {
+  left: 0;
+  background-image: url("/static/images/decoration-left.png");
+}
+
+body::after {
+  right: 0;
+  background-image: url("/static/images/decoration-right.png");
+}
+
+body > * {
+  position: relative;
+  z-index: 1;
+}
+
 @media (max-width: 760px) {
   #games-list {
     grid-template-columns: 1fr;
   }
-
+  body::before,
+  body::after {
+    display: none;
+  }
   .filters {
     grid-template-columns: 1fr;
   }
