@@ -8,6 +8,52 @@
     linear-gradient(rgb(17 24 39 / 82%), rgb(17 24 39 / 82%)),
     url("/static/images/background.jpg") center / cover fixed;
   color: #f9fafb;
+
+  --card-background: #1f2937;
+  --card-border: #374151;
+  --card-heading: #93c5fd;
+  --card-text: #e5e7eb;
+  --card-strong-text: #f9fafb;
+
+  --control-background: #111827;
+  --control-text: #f9fafb;
+  --control-border: #4b5563;
+  --search-background: #1f2937;
+  --search-border: #374151;
+  --button-background: #2563eb;
+  --button-hover: #1d4ed8;
+  --button-text: #ffffff;
+  --status-text: #d1d5db;
+
+  --heading-colour: #93c5fd;
+
+  --theme-toggle-background: #2149b6;
+  --theme-toggle-text: #bfdbfe;
+  --theme-toggle-hover: #1c40a3;
+}
+
+:root[data-theme="light"] {
+  --card-background: #ffffff;
+  --card-border: #d1d5db;
+  --card-heading: #1d4ed8;
+  --card-text: #374151;
+  --card-strong-text: #111827;
+
+  --control-background: #ffffff;
+  --control-text: #111827;
+  --control-border: #9ca3af;
+  --search-background: #ffffff;
+  --search-border: #d1d5db;
+  --button-background: #2563eb;
+  --button-hover: #1d4ed8;
+  --button-text: #ffffff;
+  --status-text: #374151;
+
+  --heading-colour: #1d4ed8;
+
+  --theme-toggle-background: #dbeafe;
+  --theme-toggle-text: #1e3a8a;
+  --theme-toggle-hover: #bfdbfe;
 }
 
 * {
@@ -22,8 +68,9 @@ body {
 
 h1 {
   margin-bottom: 1.25rem;
-  font-size: clamp(2rem, 5vw, 3rem);
+  font-size: clamp(2rem, 5vw, 3.5rem);
   text-align: center;
+  color: var(--heading-colour);
 }
 
 .filters {
@@ -34,7 +81,8 @@ h1 {
   padding: 1rem;
   border: 1px solid #374151;
   border-radius: 0.75rem;
-  background: #1f2937;
+  background: var(--search-background);
+  border-color: var(--search-border);
 }
 
 input,
@@ -49,6 +97,13 @@ button {
   color: inherit;
 }
 
+input,
+select {
+  background: var(--control-background);
+  border-color: var(--control-border);
+  color: var(--control-text);
+}
+
 input:focus,
 select:focus,
 button:focus-visible {
@@ -61,15 +116,17 @@ button {
   border: 0;
   background: #2563eb;
   font-weight: 700;
+  background: var(--button-background);
+  color: var(--button-text);
 }
 
 button:hover {
-  background: #1d4ed8;
+  background: var(--button-hover);
 }
 
 #status {
   min-height: 1.5rem;
-  color: #d1d5db;
+  color: var(--status-text);
 }
 
 #games-list {
@@ -79,26 +136,47 @@ button:hover {
   justify-content: center;
 }
 
+#themeToggle {
+  display: block;
+  margin: 0 auto 1.25rem;
+  padding: 0.65rem 0.75rem;
+  background: var(--theme-toggle-background);
+  color: var(--theme-toggle-text);
+}
+
+#themeToggle:hover {
+  background: var(--theme-toggle-hover);
+}
+
+#searchBtn {
+  background: var(--theme-toggle-background);
+  color: var(--theme-toggle-text);
+}
+
+#searchBtn:hover {
+  background: var(--theme-toggle-hover);
+}
+
 .card {
-  border: 1px solid #374151;
+  background: var(--card-background);
+  border: 1px solid var(--card-border);
   border-radius: 0.75rem;
   padding: 1rem;
-  background: #1f2937;
   box-shadow: 0 8px 20px rgb(0 0 0 / 20%);
 }
 
 .card h3 {
   margin-top: 0;
-  color: #93c5fd;
+  color: var(--card-heading);
 }
 
 .card p {
   margin: 0.4rem 0;
-  color: #e5e7eb;
+  color: var(--card-text);
 }
 
 .card strong {
-  color: #f9fafb;
+  color: var(--card-strong-text);
 }
 
 body::before,

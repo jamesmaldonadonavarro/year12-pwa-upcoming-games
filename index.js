@@ -20,7 +20,7 @@ app.get("api/games", (req, res) => {
     ORDER BY g.title`;
 
   // ? placeholders stop SQL injection, keeps code safe and secure
-  db.all(sql, [`%${search}%`, genre], (err, rows) => {
+  db.all(sql, [`%${search}%`, genre, genre], (err, rows) => {
     if (err) return res.status(500).json({ error: "Database error" });
     res.json(rows); //send results to front end as JSON
   });

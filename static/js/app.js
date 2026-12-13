@@ -65,6 +65,18 @@ function renderList(containerId, records, emptyMessage) {
   records.forEach((record) => container.appendChild(createCard(record)));
 }
 
+// ---------- Extra ------------
+
+// Sets up themes for accessibility
+function setupThemeToggle() {
+  const button = document.getElementById("themeToggle");
+
+  button.addEventListener("click", () => {
+    const isLight = document.documentElement.dataset.theme === "light";
+    document.documentElement.dataset.theme = isLight ? "dark" : "light";
+  });
+}
+
 // ---------- Data loading ----------
 
 async function fetchJSON(url) {
@@ -134,7 +146,7 @@ function setupSearch() {
     if (e.key === "Enter") runSearch();
   });
 
-  // Optional: also filter live while typing / changing the dropdown
+  // Optional: code to filter search live while typing / changing the dropdown
   // input.addEventListener("input", runSearch);
   // if (searchBy) searchBy.addEventListener("change", runSearch);
 }
@@ -152,6 +164,7 @@ function registerServiceWorker() {
 // ---------- Start ----------
 
 document.addEventListener("DOMContentLoaded", () => {
+  setupThemeToggle();
   loadCatalogue();
   setupSearch();
   registerServiceWorker();
