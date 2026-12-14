@@ -5,9 +5,13 @@
     -apple-system,
     sans-serif;
   background:
-    linear-gradient(rgb(17 24 39 / 82%), rgb(17 24 39 / 82%)),
+    linear-gradient(var(--background-overlay), var(--background-overlay)),
     url("/static/images/background.jpg") center / cover fixed;
   color: #f9fafb;
+
+  --background-overlay: rgb(17 24 39 / 82%);
+  --decoration-inset: 1rem;
+  --edge-blur: clamp(8px, 1.8vw, 28px);
 
   --card-background: #1f2937;
   --card-border: #374151;
@@ -49,7 +53,8 @@
   --button-text: #ffffff;
   --status-text: #374151;
 
-  --heading-colour: #1d4ed8;
+  --background-overlay: rgb(17 24 39 / 25%);
+  --heading-colour: #ffffff;
 
   --theme-toggle-background: #dbeafe;
   --theme-toggle-text: #1e3a8a;
@@ -58,6 +63,24 @@
 
 * {
   box-sizing: border-box;
+}
+
+:root::before {
+  content: "";
+  position: fixed;
+  inset: -32px;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(var(--background-overlay), var(--background-overlay)),
+    url("/static/images/background.jpg") center / cover fixed;
+  filter: blur(var(--edge-blur));
+  -webkit-mask-image: radial-gradient(
+    ellipse at center,
+    transparent 20%,
+    #000 100%
+  );
+  mask-image: radial-gradient(ellipse at center, transparent 20%, #000 100%);
 }
 
 body {
@@ -77,6 +100,8 @@ h1 {
   display: grid;
   grid-template-columns: minmax(220px, 1fr) repeat(2, minmax(150px, 180px)) auto;
   gap: 0.75rem;
+  width: min(100%, 70vw, 70rem);
+  margin-inline: auto;
   margin-bottom: 1rem;
   padding: 1rem;
   border: 1px solid #374151;
@@ -131,9 +156,10 @@ button:hover {
 
 #games-list {
   display: grid;
+  width: min(100%, 70vw, 70rem);
+  margin-inline: auto;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   gap: 1rem;
-  justify-content: center;
 }
 
 #themeToggle {
@@ -151,6 +177,11 @@ button:hover {
 #searchBtn {
   background: var(--theme-toggle-background);
   color: var(--theme-toggle-text);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  padding: 0;
+  justify-self: center;
 }
 
 #searchBtn:hover {
@@ -186,19 +217,25 @@ body::after {
   z-index: 0;
   top: 10vh;
   bottom: 10vh;
-  width: clamp(4rem, 12vw, 10rem);
+  width: max(
+    0px,
+    calc(
+      (100vw - min(70vw, 1068px)) / 2 - var(--decoration-inset) -
+        var(--decoration-inset)
+    )
+  );
   background: center / contain no-repeat;
-  opacity: 0.18;
+  opacity: 0.8;
   pointer-events: none;
 }
 
 body::before {
-  left: 0;
+  left: var(--decoration-inset);
   background-image: url("/static/images/decoration-left.jpg");
 }
 
 body::after {
-  right: 0;
+  right: var(--decoration-inset);
   background-image: url("/static/images/decoration-right.jpg");
 }
 
@@ -207,15 +244,27 @@ body > * {
   z-index: 1;
 }
 
-@media (max-width: 760px) {
+input,
+select,
+button {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #search,
+  #searchBtn {
+    grid-column: 1 / -1;
+  }
+
   #games-list {
     grid-template-columns: 1fr;
   }
   body::before,
   body::after {
     display: none;
-  }
-  .filters {
-    grid-template-columns: 1fr;
   }
 }
