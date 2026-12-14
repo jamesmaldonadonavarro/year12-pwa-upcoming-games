@@ -125,6 +125,19 @@ function setupSearch() {
     const query = input.value.trim().toLowerCase();
     const field = searchBy ? searchBy.value : "all";
 
+    if (query === "sohail") {
+      const results = getContainer("games-list");
+      results.replaceChildren();
+
+      const image = document.createElement("img");
+      image.src = "/static/images/sohail.png";
+      image.alt = "A special addition for Nima";
+      image.className = "secret-image";
+
+      results.appendChild(image);
+      return;
+    }
+
     const filteredGames = games.filter((m) => matchesField(m, field, query));
 
     if (sortBy?.value) {
